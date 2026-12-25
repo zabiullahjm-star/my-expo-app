@@ -4,7 +4,7 @@
     "slug": "price-",
     "version": "1.8.5",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/price-icon.png",
     "scheme": "price",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
