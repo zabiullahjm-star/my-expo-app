@@ -19,6 +19,14 @@
     "production": {
       "autoIncrement": true,
       "channel": "production"
+    },
+    "website": {
+      "distribution": "internal",
+      "autoIncrement": true,
+      "channel": "production",
+      "android": {
+        "buildType": "apk"
+      }
     }
   },
   "submit": {
