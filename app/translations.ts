@@ -1,7 +1,7 @@
 const translations = {
     fa: {
         appUpdateAvailable: "نسخه جدید برنامه در دسترس است",
-        appUpdateMessage: "برای دریافت آخرین نسخه، از وب‌سایت رسمی ما بازدید کنید.",
+        appUpdateMessage: "از بخش پشتیبانی به وب‌سایت برو و نسخه جدید را دانلود کن؛ مخصوصاً تو، مهدی!",
         latestVersion: "آخرین نسخه",
         updateFromWebsite: "به‌روزرسانی از وب‌سایت",
         loading: "در حال بارگذاری...", retry: "🔄 تلاش دوباره", searchPlaceholder: "جستجوی کوین...", coinName: "نام کوین", usdtPrice: "قیمت (USDT)", tomanPrice: "قیمت (تومان)", noResults: "کوینی با نام", notFound: "یافت نشد", error: "⚠️ خطا در بروزرسانی قیمت‌ها", settingsTitle: "تنظیمات", viewFullChart: "مشاهده نمودار کامل", supportTab: "پشتیبانی", offlineMessage: "اینترنت ضعیف یا ناپایدار", close: "بستن",
@@ -14,7 +14,7 @@ const translations = {
 
     en: {
         appUpdateAvailable: "A new app update is available",
-        appUpdateMessage: "Visit our official website to get the latest version.",
+        appUpdateMessage: "Go to the website from Support and download the new version—especially you, Mahdi!",
         latestVersion: "Latest version",
         updateFromWebsite: "Update from website",
         loading: "Loading...", retry: "🔄 Retry", searchPlaceholder: "Search for a coin...", coinName: "Coin Name", usdtPrice: "Price (USDT)", tomanPrice: "Price (Toman)", noResults: "No coin named", notFound: "found", error: "⚠️ Error updating prices", settingsTitle: "Settings", viewFullChart: "View Full Chart", supportTab: "Support", offlineMessage: "You are offline, price can't be up to date.", close: "Close",
